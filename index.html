@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mathis Glaner, cybersécurité</title>
+<meta name="description" content="Portfolio de Mathis Glaner, en mastère cybersécurité et en alternance. Projets, compétences, parcours et contact. Disponible en octobre 2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mathis Glaner, cybersécurité">
+<meta property="og:description" content="Portfolio de Mathis Glaner, en mastère cybersécurité et en alternance. Projets, compétences, parcours et contact. Disponible en octobre 2027.">
+<!-- Aperçu LinkedIn : remplacez VOTRE-ADRESSE par l'adresse du site, puis retirez les marques de commentaire autour de la ligne suivante -->
+<!-- <meta property="og:image" content="https://VOTRE-ADRESSE/apercu.png"> -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Onest;src:url(onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1230);--ink:light-dark(#14183a,#f1f2ff);--soft:light-dark(#565b7c,#b4b9dc);--line:light-dark(#dfe2f0,#30366a);
+--blue:#2f55ff;--sky:light-dark(#dde7ff,#1d2558);--peach:light-dark(#ffdccd,#4a2838);--coral:light-dark(#f4593a,#ff8a6e);--night:light-dark(#14183a,#1a1f4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:92px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Onest,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.8vw,52px)}h3{font-size:clamp(23px,2.4vw,28px);letter-spacing:-.02em}p{margin:0;max-width:60ch}
+.band{padding:clamp(52px,7vw,100px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.note{font-size:15px;color:var(--soft);margin-top:12px}
+button,.btn{font:600 16px/1.2 Onest,"Segoe UI",sans-serif;min-height:50px;padding:14px 24px;border:0;border-radius:99px;background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:background .2s,color .2s}
+.btn.full{background:var(--blue);color:#fff}.btn.full:hover{background:#1d3fe0}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:12px;z-index:5;width:max-content;max-width:calc(100% - 24px);margin:12px auto -68px;padding:4px;display:flex;border-radius:99px;background:light-dark(#ffffffd9,#1a1f4ce0);backdrop-filter:blur(14px);box-shadow:0 6px 28px light-dark(#2f55ff24,#0006)}
+nav a{color:inherit;text-decoration:none;font-size:15px;font-weight:500;min-height:48px;padding:0 clamp(9px,2vw,20px);border-radius:99px;display:flex;align-items:center}
+nav a:hover{background:var(--sky)}
+.hero{padding-top:108px;padding-bottom:0;background:radial-gradient(60% 70% at 88% 20%,light-dark(#ffd3c0,#5a2c41),transparent),radial-gradient(70% 80% at 45% 0,light-dark(#cfddff,#26317a),transparent),linear-gradient(light-dark(#e9efff,#151a45),var(--bg))}
+.open{display:grid;align-items:center;gap:12px 32px}
+h1{font-size:clamp(50px,8vw,104px);line-height:.96;letter-spacing:-.05em}
+.role{font-size:clamp(21px,2.5vw,29px);font-weight:500;line-height:1.25;letter-spacing:-.02em;margin-top:20px}
+.lead{color:var(--soft);font-size:18px;margin:16px 0 28px;max-width:44ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.acts .btn:not(.full){box-shadow:inset 0 0 0 2px var(--ink);background:transparent}.acts .btn:not(.full):hover{background:var(--ink);color:var(--bg)}
+#print{display:block;width:100%;height:clamp(380px,62vw,680px);color:light-dark(#2f55ff,#8ea5ff);border:0 solid light-dark(#ff6847,#ff9378);cursor:pointer;touch-action:pan-y}
+@media(min-width:680px){.open{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+</style>
+<nav aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav>
+<header class="band hero" id="accueil"><div class="in open">
+<div><h1>Mathis Glaner</h1><p class="role">Mastère cybersécurité, en alternance</p>
+<p class="lead">J'apprends à concevoir des systèmes qui résistent, et à repérer vite ceux qui ne résistent plus. Je cherche mon premier poste pour octobre 2027.</p>
+<div class="acts"><a class="btn full" href="#projets">Voir les projets</a><a class="btn" href="#contact">Me contacter</a></div></div>
+<canvas id="print" role="img" aria-label="Empreinte digitale dont les lignes ondulent sous le pointeur"></canvas>
+</div></header>
+
+<style>
+.proj{display:grid;gap:20px;margin-top:40px}
+.proj article{border-radius:32px;padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;gap:28px;justify-content:space-between}
+.proj svg{display:block;width:100%}.proj svg text{font:500 16px Onest,"Segoe UI",sans-serif;fill:currentColor}
+.proj p{margin-top:12px}.proj .tools{font-size:15px;font-weight:600;margin-top:16px}
+.a{background:var(--blue);color:#fff}.b{background:var(--peach)}.c{background:var(--night);color:#fff}
+@media(min-width:760px){.proj{grid-template-columns:1fr 1fr}.proj .a{grid-column:1/3;display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:48px}}
+@media(max-width:560px){.a svg text{font-size:21px!important}}
+</style>
+<section class="band" id="projets"><div class="in">
+<h2>Projets et veille</h2>
+<div class="proj">
+<article class="a"><div><h3>Sécuriser l'Active Directory de mon entreprise</h3><p>L'Active Directory gère les comptes et les droits de toute l'entreprise. Une seule erreur de configuration peut suffire à en donner le contrôle à un attaquant.</p><p>Ce projet vise à renforcer l'annuaire avec ORADAD, l'outil de l'ANSSI qui en collecte les données pour les comparer à des points de contrôle de sécurité.</p><p class="tools">ORADAD, Active Directory, points de contrôle ANSSI</p></div>
+<svg viewBox="0 0 540 320" role="img" aria-label="Schéma : l'annuaire Active Directory passe par trois étapes, collecte avec ORADAD, analyse des écarts, puis correction">
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M100 92V146M36 196V146H164V196M100 146V196M150 62H266M400 98V124M400 196V222"/></g>
+<path d="M100 26q26 18 50 20v34c0 32-22 50-50 60-28-10-50-28-50-60v-34q24-2 50-20z" fill="#ff7e60"/><path d="M79 84l15 16 28-32" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#6f8aff"><circle cx="36" cy="212" r="26"/><circle cx="100" cy="212" r="26"/><circle cx="164" cy="212" r="26"/></g>
+<g fill="#fff"><circle cx="36" cy="205" r="7"/><path d="M23 225a13 11 0 0 1 26 0z"/><circle cx="100" cy="205" r="7"/><path d="M87 225a13 11 0 0 1 26 0z"/><rect x="151" y="202" width="26" height="17" rx="3"/><path d="M158 224h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<text x="100" y="274" text-anchor="middle">Active Directory</text>
+<g fill="#fff"><rect x="266" y="26" width="268" height="72" rx="24"/><rect x="266" y="124" width="268" height="72" rx="24"/><rect x="266" y="222" width="268" height="72" rx="24"/></g>
+<g text-anchor="middle" style="color:#14183a"><text x="400" y="68">Collecte avec ORADAD</text><text x="400" y="166">Analyse des écarts</text><text x="400" y="264">Correction</text></g></svg></article>
+<article class="b"><svg viewBox="0 0 400 230" role="img" aria-label="Schéma : quand le service principal tombe en panne, les utilisateurs basculent vers l'infrastructure de secours">
+<path d="M92 104C150 104 140 52 204 52" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><path d="M92 126C150 126 140 178 204 178" fill="none" stroke="var(--blue)" stroke-width="6" stroke-linecap="round"/>
+<circle cx="52" cy="115" r="42" fill="var(--ink)"/><g fill="var(--bg)"><circle cx="52" cy="103" r="11"/><path d="M31 136a21 18 0 0 1 42 0z"/></g><text x="52" y="184" text-anchor="middle">Équipes</text>
+<rect x="204" y="10" width="192" height="84" rx="24" fill="var(--bg)"/><circle cx="240" cy="52" r="17" fill="var(--coral)"/><path d="M233 45l14 14M247 45l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="268" y="47">Service</text><text x="268" y="68">en panne</text>
+<rect x="204" y="136" width="192" height="84" rx="24" fill="var(--blue)"/><circle cx="240" cy="178" r="17" fill="#fff"/><path d="M232 178l6 7 11-13" fill="none" stroke="#2f55ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g style="color:#fff"><text x="268" y="173">Secours</text><text x="268" y="194">actif</text></g></svg>
+<div><h3>Continuer à travailler quand le cloud tombe</h3><p>Quand un service mondial comme Outlook tombe en panne, c'est toute l'entreprise qui peut s'arrêter. Ce projet met en place une infrastructure de secours pour que les équipes gardent leurs outils essentiels et poursuivent leur activité.</p><p class="tools">Continuité d'activité, infrastructure de secours</p></div></article>
+<article class="c"><svg viewBox="0 0 400 230" role="img" aria-label="Schéma : un fil d'actualité avec une nouvelle vulnérabilité, un correctif publié et une technique d'attaque"><rect x="40" y="7" width="320" height="64" rx="22" fill="#2b3270"/><circle cx="76" cy="39" r="18" fill="#ff7e60"/><path d="M0-8V2M0 8v.1" transform="translate(76 39)" fill="none" stroke="#14183a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="108" y="45">Nouvelle vulnérabilité</text><circle cx="334" cy="39" r="6" fill="#ff7e60"/><rect x="40" y="83" width="320" height="64" rx="22" fill="#2b3270"/><circle cx="76" cy="115" r="18" fill="#8ea5ff"/><path d="M-8 0l6 6 10-12" transform="translate(76 115)" fill="none" stroke="#14183a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="108" y="121">Correctif publié</text><circle cx="334" cy="115" r="6" fill="#ff7e60"/><rect x="40" y="159" width="320" height="64" rx="22" fill="#2b3270"/><circle cx="76" cy="191" r="18" fill="#ffdccd"/><path d="M-3-3m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M2 2l7 7" transform="translate(76 191)" fill="none" stroke="#14183a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="108" y="197">Technique d'attaque</text></svg>
+<div><h3>Suivre l'actualité de la cybersécurité</h3><p>Les menaces, les failles et les outils changent sans arrêt. Je fais une veille régulière sur des sites spécialisés pour rester à jour et comprendre ce qui évolue dans le métier.</p><p class="tools">Veille régulière, sites spécialisés</p></div></article>
+</div></div></section>
+
+<style>
+.tint{background:var(--sky)}
+.skills{margin:36px 0 0;display:grid}
+.skills div{display:grid;gap:10px 32px;padding:26px 0;border-top:1px solid light-dark(#b3c4f5,#3a4588)}
+.skills dt{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.1}.skills dd{margin:0}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.skills li{background:var(--bg);border-radius:99px;padding:6px 15px;font-size:15px;font-weight:500}
+@media(min-width:680px){.skills div{grid-template-columns:.75fr 1.1fr 1.1fr;align-items:center}}
+</style>
+<section class="band tint" id="competences"><div class="in"><h2>Compétences</h2>
+<dl class="skills" id="sk"></dl></div></section>
+
+<style>
+.path{list-style:none;margin:48px 0 0 14px;padding:0;display:grid}
+.path li{position:relative;padding:0 0 34px 34px;border-left:3px solid var(--line)}
+.path li::before{content:"";position:absolute;left:-12px;top:4px;width:21px;height:21px;border-radius:50%;background:var(--blue);border:5px solid var(--bg);box-shadow:0 0 0 3px var(--blue)}
+.path li:last-child{border-color:transparent;padding-bottom:0}.path li:last-child::before{background:var(--coral);box-shadow:0 0 0 3px var(--coral)}
+.path time{display:block;font-size:28px;font-weight:600;letter-spacing:-.03em;line-height:1.1;margin-bottom:10px}.path h3{font-size:19px;letter-spacing:-.01em;line-height:1.3;margin-bottom:4px}.path p{color:var(--soft)}
+@media(min-width:760px){.path{margin-left:0;grid-template-columns:repeat(4,minmax(0,1fr))}.path li{border-left:0;border-top:3px solid var(--line);padding:32px 24px 0 0}.path li::before{left:3px;top:-12px}}
+</style>
+<section class="band" id="parcours"><div class="in"><h2>Parcours</h2>
+<ol class="path">
+<li><time>2022 à 2024</time><h3>BTS SIO, spécialité SISR</h3><p>Services informatiques aux organisations : infrastructure, systèmes et réseaux.</p></li>
+<li><time>2024 à 2025</time><h3>Licence professionnelle</h3><p>Métiers des réseaux et télécommunications.</p></li>
+<li><time>2025 à 2027</time><h3>Mastère cybersécurité, en alternance</h3><p>En cours. Formation menant à un titre reconnu, inscrit au RNCP.</p></li>
+<li><time>Octobre 2027</time><h3>Fin d'études</h3><p>Disponible pour un premier poste.</p></li>
+</ol></div></section>
+
+<style>
+.end{padding-top:0}.duo{display:grid;gap:20px}.duo>div{border-radius:32px;padding:clamp(24px,3.6vw,48px)}
+.game{background:var(--peach)}.game p{margin-top:10px}
+.row{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:5px}#msg{margin:22px 0 14px;max-width:460px}
+.row b{background:var(--bg);font-weight:600;font-size:clamp(16px,1.9vw,21px);line-height:1;padding:12px 0;text-align:center;border-radius:10px;transition:background .3s,color .3s}
+.ok .row b{background:var(--blue);color:#fff}
+.keys{display:flex;gap:12px;align-items:center;max-width:460px}.keys button{width:50px;padding:0;font-size:22px;flex:none}#key{flex:1;height:44px;margin:0;accent-color:var(--blue)}
+#say{min-height:4.8em}
+.reach{background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.mail{font-size:clamp(20px,2.4vw,28px);font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere;margin:18px 0}
+.reach a{color:#fff}.mail a{text-decoration:none}.mail a:hover{text-decoration:underline}.links a{font-weight:500;padding:10px 0;margin:-10px 0}.reach button{background:#fff;color:#14183a}.links{list-style:none;margin:0;padding:0}.links li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid #8199ff}
+footer{padding:0 max(5vw,16px) 36px;color:var(--soft);font-size:15px}
+@media(min-width:680px){.duo{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band end" id="contact"><div class="in duo">
+<div class="reach"><div><h2>Parlons de votre équipe</h2><p class="mail" id="mail"><a href="mailto:glaner.mathis@gmail.com">glaner.mathis@gmail.com</a></p><button id="copy" type="button">Copier l'adresse</button></div>
+<ul class="links"><li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/mathis-glaner" target="_blank" rel="noopener">mathis-glaner</a></li><li><strong>CV</strong><a href="https://drive.google.com/file/d/1cl1TIWviCoNbGSLBaLeQYxPsw-Rnmum1/view" target="_blank" rel="noopener">Voir le PDF</a></li></ul></div>
+<div class="game" id="game"><h3>Un message chiffré vous attend</h3><p>Trouvez la clé pour le lire.</p><div id="msg" aria-hidden="true"></div>
+<div class="keys"><button id="less" type="button" aria-label="Clé précédente">−</button><input id="key" type="range" min="0" max="25" value="3" aria-label="Clé de chiffrement"><button id="more" type="button" aria-label="Clé suivante">+</button></div><p id="say" aria-live="polite"></p></div>
+</div></section>
+<footer><div class="in">Mathis Glaner, mastère cybersécurité en alternance</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),A='ABCDEFGHIJKLMNOPQRSTUVWXYZ',KEY=9;
+$('sk').innerHTML=[
+['Protéger','Durcir des systèmes, segmenter un réseau, gérer les identités et les accès.','Linux, Windows Server, Active Directory, ORADAD, Pare-feu'],
+['Détecter','Collecter les journaux, analyser le trafic réseau, qualifier une alerte.','SIEM, Wireshark'],
+['Tester','Repérer les machines et les services exposés d\'un réseau, dans un cadre autorisé.','Nmap'],
+['Encadrer','Analyser les risques et traduire une exigence en mesures concrètes.','ISO 27001, RGPD, Continuité d\'activité']
+].map(([t,d,o])=>`<div><dt>${t}</dt><dd>${d}</dd><dd><ul>${o.split(', ').map(x=>`<li>${x}</li>`).join('')}</ul></dd></div>`).join('');
+
+const shift=(s,k)=>s.replace(/[A-Z]/g,c=>A[(A.indexOf(c)+k+26)%26]),secret=['DISPONIBLE','EN OCTOBRE'].map(w=>shift(w,KEY));
+let k=3;
+const set=n=>{k=(n+26)%26;$('key').value=k;const ok=k===KEY;$('game').classList.toggle('ok',ok);
+  $('msg').innerHTML=secret.map(w=>`<div class="row">${[...shift(w,-k)].map(c=>c===' '?'<span></span>':`<b>${c}</b>`).join('')}</div>`).join('');
+  $('say').textContent=ok?"Clé 9, message déchiffré : disponible en octobre. Il n'y avait que 26 clés à essayer, d'où l'intérêt du chiffrement moderne.":`Clé ${k}. Déplacez le curseur jusqu'à pouvoir lire le message.`};
+$('key').oninput=e=>set(+e.target.value);$('less').onclick=()=>set(k-1);$('more').onclick=()=>set(k+1);set(3);
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('mail').textContent);b.textContent='Adresse copiée'}catch{b.textContent="Sélectionnez l'adresse pour la copier"}setTimeout(()=>b.textContent="Copier l'adresse",2500)};
+
+/* Empreinte : crêtes en arches autour d'un coeur en boucle, coupées par de petites interruptions */
+const C=$('print'),x=C.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)');
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const ridges=[];
+for(let i=0;i<17;i++){
+  const a=10+i*13.4,p=[],lift=i<6?0:(i-6)*2.2;
+  const leg=i<2?a*1.6:330;
+  for(let y=leg;y>0;y-=7)p.push([-a-y*y*.00022*(i*.5)+Math.sin(y*.02+i*.25)*3,y]);
+  for(let t=0;t<=1;t+=1/Math.max(12,a*.45|0)){const q=Math.PI*(1-t);p.push([Math.cos(q)*a,-Math.sin(q)*(a*1.16+lift)])}
+  for(let y=7;y<leg*(i%3?1:.8);y+=7)p.push([a+y*y*.00022*(i*.5)+Math.sin(y*.02+i*.25)*3,y]);
+  const cut=new Set();for(let g=0;g<1+i/3;g++){const s=rnd()*p.length|0;for(let j=0;j<(i<4?3:4);j++)cut.add(s+j)}
+  ridges.push({p,cut});
+}
+let W=0,H=0,mx=0,my=0,pow=0,goal=0,scan=0,seen=true,raf=0,t0=performance.now();
+const draw=now=>{
+  const s=Math.min(W/500,H/620),T=(now-t0)/1000,cs=getComputedStyle(C),d=devicePixelRatio||1;
+  x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);x.translate(W/2,H*.5);x.scale(s,s);x.rotate(.1);
+  const g=x.createLinearGradient(-120,-290,150,290);g.addColorStop(.15,cs.color);g.addColorStop(.95,cs.borderTopColor);
+  x.strokeStyle=g;x.lineCap=x.lineJoin='round';
+  const sy=-330+scan*680;
+  for(const {p,cut} of ridges){let on=false,w=0;
+    for(let j=0;j<p.length;j++){
+      let X=p[j][0],Y=p[j][1]-30;const e=(X/222)**2+((Y)/288)**2;
+      if(e>1||cut.has(j)){if(on)x.stroke();on=false;continue}
+      X+=Math.sin(T*.8+Y*.014)*2.2;Y+=Math.cos(T*.7+X*.016)*2.2;
+      const dx=X-mx,dy=Y-my,q=Math.exp(-(dx*dx+dy*dy)/5200)*pow,l=Math.hypot(dx,dy)||1;
+      X+=dx/l*q*20;Y+=dy/l*q*20;
+      const z=scan<1?Math.exp(-(((Y-sy)/42)**2)):0;
+      if(on&&(j%4===0)){x.lineTo(X,Y);x.stroke();on=false}
+      if(!on){w=6.2+z*4+q*1.5;x.lineWidth=w;x.beginPath();x.moveTo(X,Y);on=true}else x.lineTo(X,Y);
+    }
+    if(on)x.stroke()}
+};
+const loop=n=>{pow+=(goal-pow)*.08;if(scan<1)scan=Math.min(1,scan+.009);draw(n);raf=seen&&!still.matches?requestAnimationFrame(loop):0};
+const go=()=>{if(still.matches){scan=1;draw(t0)}else if(!raf&&seen)raf=requestAnimationFrame(loop)};
+const roC=new ResizeObserver(()=>{const d=devicePixelRatio||1;W=C.clientWidth;H=C.clientHeight;C.width=W*d;C.height=H*d;scan=still.matches?1:scan;draw(performance.now());go()});roC.observe(C);
+const ioC=new IntersectionObserver(e=>{seen=e[0].isIntersecting;go()});ioC.observe(C);
+still.addEventListener('change',go);
+new MutationObserver(()=>draw(performance.now())).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+C.onpointermove=e=>{const r=C.getBoundingClientRect(),s=Math.min(W/500,H/620);mx=(e.clientX-r.left-W/2)/s;my=(e.clientY-r.top-H/2)/s;goal=1};
+C.onpointerleave=C.onpointercancel=()=>goal=0;C.onclick=()=>{scan=0;go()};
+}
+</script>
+</body>
+</html>
