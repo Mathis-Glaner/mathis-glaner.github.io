@@ -35,6 +35,7 @@ button,.btn{font:600 16px/1.2 Onest,"Segoe UI",sans-serif;min-height:50px;paddin
 nav{position:sticky;top:12px;z-index:5;width:max-content;max-width:calc(100% - 24px);margin:12px auto -68px;padding:4px;display:flex;border-radius:99px;background:light-dark(#ffffffd9,#1a1f4ce0);backdrop-filter:blur(14px);box-shadow:0 6px 28px light-dark(#2f55ff24,#0006)}
 nav a{color:inherit;text-decoration:none;font-size:15px;font-weight:500;min-height:48px;padding:0 clamp(9px,2vw,20px);border-radius:99px;display:flex;align-items:center}
 nav a:hover{background:var(--sky)}
+@media(max-width:480px){nav a{font-size:14px;padding:0 9px}nav a:first-child{display:none}}
 .hero{padding-top:108px;padding-bottom:0;background:radial-gradient(60% 70% at 88% 20%,light-dark(#ffd3c0,#5a2c41),transparent),radial-gradient(70% 80% at 45% 0,light-dark(#cfddff,#26317a),transparent),linear-gradient(light-dark(#e9efff,#151a45),var(--bg))}
 .lang{width:max-content;margin:0 0 22px auto;padding:4px;display:flex;border-radius:99px;background:light-dark(#ffffffd9,#1a1f4ce0)}
 .lang button{min-height:44px;padding:0 15px;font-size:15px;background:none}.lang button:hover{background:var(--sky)}.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -43,6 +44,7 @@ nav a:hover{background:var(--sky)}
 :lang(ja) body,body:lang(ja){font-family:Onest,"Hiragino Sans","Yu Gothic UI","Noto Sans JP",Meiryo,sans-serif;line-break:strict}
 :lang(ja) :is(h1,h2,h3,dt,time,.role){letter-spacing:0;line-height:1.3;word-break:auto-phrase}:lang(ja) h1{letter-spacing:-.05em!important;line-height:.96!important}
 :lang(ja) :is(button,.btn,svg text){font-family:Onest,"Hiragino Sans","Yu Gothic UI","Noto Sans JP",Meiryo,sans-serif}
+:lang(ja) .skills dt{font-size:clamp(24px,2.7vw,36px)}
 .open{display:grid;align-items:center;gap:12px 32px}
 h1{font-size:clamp(50px,8vw,104px);line-height:.96;letter-spacing:-.05em}
 .role{font-size:clamp(21px,2.5vw,29px);font-weight:500;line-height:1.25;letter-spacing:-.02em;margin-top:20px}
@@ -51,7 +53,7 @@ h1{font-size:clamp(50px,8vw,104px);line-height:.96;letter-spacing:-.05em}
 #print{display:block;width:100%;height:clamp(380px,62vw,680px);color:light-dark(#2f55ff,#8ea5ff);border:0 solid light-dark(#ff6847,#ff9378);cursor:pointer;touch-action:pan-y}
 @media(min-width:680px){.open{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
 </style>
-<nav aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#experience">Expérience</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav>
 <header class="band hero" id="accueil"><div class="lang" id="lang" role="group" aria-label="Langue du site"><button type="button" data-l="fr" lang="fr" aria-label="Français">FR</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button><button type="button" data-l="ja" lang="ja">日本語</button></div><div class="in open">
 <div><h1>Mathis Glaner</h1><p class="role">Mastère « Manager en infrastructures et cybersécurité des SI », en alternance</p>
 <p class="lead">J'apprends à concevoir des systèmes résilients, et à repérer ceux qui ne résistent plus. Je cherche mon premier poste pour octobre 2027.</p>
@@ -91,6 +93,21 @@ h1{font-size:clamp(50px,8vw,104px);line-height:.96;letter-spacing:-.05em}
 </div></div></section>
 
 <style>
+.xp{background:var(--peach)}.jobs{list-style:none;margin:36px 0 0;padding:0}
+.jobs>li{display:grid;gap:8px 32px;padding:28px 0;border-top:1px solid light-dark(#eab59f,#7a4a5e)}
+.jobs time{font-size:clamp(20px,2.2vw,25px);font-weight:600;letter-spacing:-.02em;line-height:1.2}.jobs h3{margin-bottom:4px}
+.jobs ul{list-style:disc;margin:0;padding-left:20px;display:grid;gap:6px;align-content:start}.jobs ul li::marker{color:var(--coral)}
+@media(min-width:760px){.jobs>li{grid-template-columns:.75fr 1.1fr 1.4fr}}
+</style>
+<section class="band xp" id="experience"><div class="in"><h2>Expérience</h2>
+<ol class="jobs">
+<li><time>Depuis octobre 2025</time><div><h3>Alternant en cybersécurité</h3><p>Hôpital public de santé mentale</p></div><ul><li>Audits mensuels de l'Active Directory</li><li>Exploitation de l'EDR et traitement des incidents</li><li>Audit de sécurité d'un campus</li><li>Préparation des postes et déploiement d'appareils sécurisés pour les patients</li><li>Support aux utilisateurs, y compris sur site</li></ul></li>
+<li><time>Mai à juillet 2025</time><div><h3>Stage réseau et support</h3><p>Swiss Krono, industrie du bois</p></div><ul><li>Analyse et cartographie de la couverture Wi-Fi</li><li>Gestion des commutateurs réseau</li><li>Installation des postes et support aux utilisateurs</li></ul></li>
+<li><time>Janvier à mars 2024</time><div><h3>Stage supervision et réseau</h3><p>Agence régionale de santé (ARS) Centre-Val de Loire</p></div><ul><li>Déploiement d'un serveur de supervision Zabbix avec découverte automatique</li><li>Configuration de commutateurs Aruba</li><li>Mise en place d'un poste dédié au support informatique</li></ul></li>
+<li><time>Juillet à août 2023</time><div><h3>Stage supervision</h3><p>Agence régionale de santé (ARS) Centre-Val de Loire</p></div><ul><li>Étude de solutions pour remplacer l'outil de supervision existant</li><li>Déploiement d'un serveur Nagios et configuration de SNMP v2 et v3</li><li>Écriture de scripts de supervision en Bash</li></ul></li>
+</ol></div></section>
+
+<style>
 .tint{background:var(--sky)}
 .skills{margin:36px 0 0;display:grid}
 .skills div{display:grid;gap:10px 32px;padding:26px 0;border-top:1px solid light-dark(#b3c4f5,#3a4588)}
@@ -105,17 +122,19 @@ h1{font-size:clamp(50px,8vw,104px);line-height:.96;letter-spacing:-.05em}
 .path{list-style:none;margin:48px 0 0 14px;padding:0;display:grid}
 .path li{position:relative;padding:0 0 34px 34px;border-left:3px solid var(--line)}
 .path li::before{content:"";position:absolute;left:-12px;top:4px;width:21px;height:21px;border-radius:50%;background:var(--blue);border:5px solid var(--bg);box-shadow:0 0 0 3px var(--blue)}
+.tongues{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:44px 0 0}.tongues dt{font-size:19px;font-weight:600;margin-right:8px}.tongues dd{margin:0;background:var(--sky);border-radius:99px;padding:6px 15px;font-size:15px;font-weight:500}
 .path li:last-child{border-color:transparent;padding-bottom:0}.path li:last-child::before{background:var(--coral);box-shadow:0 0 0 3px var(--coral)}
 .path time{display:block;font-size:28px;font-weight:600;letter-spacing:-.03em;line-height:1.1;margin-bottom:10px}.path h3{font-size:19px;letter-spacing:-.01em;line-height:1.3;margin-bottom:4px}.path p{color:var(--soft)}
 @media(min-width:760px){.path{margin-left:0;grid-template-columns:repeat(4,minmax(0,1fr))}.path li{border-left:0;border-top:3px solid var(--line);padding:32px 24px 0 0}.path li::before{left:3px;top:-12px}}
 </style>
 <section class="band" id="parcours"><div class="in"><h2>Parcours</h2>
 <ol class="path">
-<li><time>2022 à 2024</time><h3>BTS SIO, spécialité SISR</h3><p>Services informatiques aux organisations : infrastructure, systèmes et réseaux.</p></li>
-<li><time>2024 à 2025</time><h3>Licence professionnelle</h3><p>Métiers des réseaux et télécommunications.</p></li>
-<li><time>2025 à 2027</time><h3 data-k="Mastère « Manager en infrastructures et cybersécurité des SI », en alternance ">Mastère « Manager en infrastructures et cybersécurité des SI », en alternance</h3><p>En cours. Formation menant à un titre reconnu, inscrit au RNCP.</p></li>
+<li><time>2022 à 2024</time><h3>BTS SIO, spécialité SISR</h3><p>Lycée Benjamin Franklin. Services informatiques aux organisations : infrastructure, systèmes et réseaux.</p></li>
+<li><time>2024 à 2025</time><h3>Licence professionnelle</h3><p>Université Paris-Saclay. Métiers des réseaux et télécommunications.</p></li>
+<li><time>2025 à 2027</time><h3 data-k="Mastère « Manager en infrastructures et cybersécurité des SI », en alternance ">Mastère « Manager en infrastructures et cybersécurité des SI », en alternance</h3><p>CESI, en cours. Formation menant à un titre reconnu, inscrit au RNCP.</p></li>
 <li><time>Octobre 2027</time><h3>Fin d'études</h3><p>Disponible pour un premier poste.</p></li>
-</ol></div></section>
+</ol>
+<dl class="tongues"><dt>Langues</dt><dd>Français, langue maternelle</dd><dd>Anglais, niveau B2</dd></dl></div></section>
 
 <style>
 .end{padding-top:0}.duo{display:grid;gap:20px}.duo>div{border-radius:32px;padding:clamp(24px,3.6vw,48px)}
@@ -133,7 +152,7 @@ footer{padding:0 max(5vw,16px) 36px;color:var(--soft);font-size:15px}
 </style>
 <section class="band end" id="contact"><div class="in duo">
 <div class="reach"><div><h2>Contacts</h2><p class="mail" id="mail"><a href="mailto:glaner.mathis@gmail.com">glaner.mathis@gmail.com</a></p><button id="copy" type="button">Copier l'adresse</button></div>
-<ul class="links"><li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/mathis-glaner" target="_blank" rel="noopener">mathis-glaner</a></li><li><strong>CV</strong><a href="https://drive.google.com/file/d/1cl1TIWviCoNbGSLBaLeQYxPsw-Rnmum1/view" target="_blank" rel="noopener">Voir le PDF</a></li></ul></div>
+<ul class="links"><li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/mathis-glaner" target="_blank" rel="noopener">mathis-glaner</a></li><li><strong>CV</strong><a id="cv" href="https://drive.google.com/file/d/1cl1TIWviCoNbGSLBaLeQYxPsw-Rnmum1/view" target="_blank" rel="noopener">Voir le PDF</a></li></ul></div>
 <div class="game" id="game"><h3>Un message chiffré vous attend</h3><p>Trouvez la clé pour le lire.</p><div id="msg" aria-hidden="true"></div>
 <div class="keys"><button id="less" type="button" aria-label="Clé précédente">−</button><input id="key" type="range" min="0" max="25" value="3" aria-label="Clé de chiffrement"><button id="more" type="button" aria-label="Clé suivante">+</button></div><p id="say" aria-live="polite"></p></div>
 </div></section>
@@ -145,7 +164,7 @@ footer{padding:0 max(5vw,16px) 36px;color:var(--soft);font-size:15px}
 const TR=[
 ["Projets", "Projects", "プロジェクト"],
 ["Compétences", "Skills", "スキル"],
-["Parcours", "Education", "経歴"],
+["Parcours", "Education", "学歴"],
 ["Contact", "Contact", "連絡先"],
 ["Mastère « Manager en infrastructures et cybersécurité des SI », en alternance", "Work-study postgraduate in IT infrastructure and cybersecurity management", "ITインフラとサイバーセキュリティを専攻、企業での実務にも従事"],
 ["Mastère « Manager en infrastructures et cybersécurité des SI », en alternance ", "Mastère in IT Infrastructure and Cybersecurity Management (work-study)", "ITインフラ・サイバーセキュリティ管理課程（Mastère）"],
@@ -174,31 +193,18 @@ const TR=[
 ["Suivre l'actualité de la cybersécurité", "Staying up to date with cybersecurity", "サイバーセキュリティの最新動向を追う"],
 ["Les menaces, les failles et les outils changent sans arrêt. Je fais une veille régulière sur des sites spécialisés pour rester à jour et comprendre ce qui évolue dans le métier.", "Threats, vulnerabilities and tools are constantly evolving. I regularly read specialist websites to keep my knowledge current and understand how the field is changing.", "脅威や脆弱性、ツールは日々変化しています。知識を常に最新の状態に保ち、業界の動向を把握するため、専門サイトで定期的に情報を収集しています。"],
 ["Veille régulière, sites spécialisés", "Regular reading, specialist websites", "定期的な情報収集、専門サイト"],
-["Protéger", "Protect", "防御"],
-["Détecter", "Detect", "検知"],
-["Tester", "Test", "診断"],
-["Encadrer", "Govern", "リスク管理"],
-["Durcir des systèmes, segmenter un réseau, gérer les identités et les accès.", "Hardening systems, segmenting networks, and managing identities and access.", "システムの堅牢化、ネットワークの分割、IDとアクセス権限の管理"],
-["Collecter les journaux, analyser le trafic réseau, qualifier une alerte.", "Collecting logs, analysing network traffic and triaging alerts.", "ログの収集、ネットワーク通信の分析、アラートの優先度判断"],
-["Repérer les machines et les services exposés d'un réseau, dans un cadre autorisé.", "Identifying exposed hosts and services on a network, with proper authorisation.", "許可を得た範囲での、外部に露出した機器やサービスの洗い出し"],
-["Analyser les risques et traduire une exigence en mesures concrètes.", "Assessing risks and turning requirements into practical measures.", "リスクの評価と、要件に基づく具体的な対策の立案"],
-["Pare-feu", "Firewall", "ファイアウォール"],
-["RGPD", "GDPR", "GDPR"],
 ["Continuité d'activité", "Business continuity", "事業継続"],
 ["2022 à 2024", "2022–2024", "2022年〜2024年"],
 ["2024 à 2025", "2024–2025", "2024年〜2025年"],
 ["2025 à 2027", "2025–2027", "2025年〜2027年"],
 ["Octobre 2027", "October 2027", "2027年10月"],
 ["BTS SIO, spécialité SISR", "BTS SIO, systems and networks track", "BTS SIO（インフラ・ネットワーク専攻）"],
-["Services informatiques aux organisations : infrastructure, systèmes et réseaux.", "A two-year French higher education diploma in IT, focused on infrastructure, systems and networks.", "フランスの2年制高等教育課程（IT分野）。インフラ、システム、ネットワークを学びました。"],
 ["Licence professionnelle", "Vocational bachelor's degree", "職業学士号（Licence professionnelle）"],
-["Métiers des réseaux et télécommunications.", "Networks and telecommunications.", "ネットワーク・通信分野"],
-["En cours. Formation menant à un titre reconnu, inscrit au RNCP.", "In progress. Leads to a recognised qualification listed in France's national register (RNCP).", "在学中。企業で働きながら学び、フランスの国家職業資格登録簿（RNCP）に登録された資格の取得を目指しています。"],
 ["Fin d'études", "Graduation", "卒業予定"],
 ["Disponible pour un premier poste.", "Available for my first role.", "この時期から就業可能です。"],
 ["Contacts", "Contact", "お問い合わせ"],
-["CV", "CV", "履歴書"],
-["Voir le PDF", "View PDF (in French)", "PDFを見る（フランス語）"],
+["CV", "CV", "職務経歴書"],
+["Voir le PDF", "View PDF", "PDFを見る"],
 ["Un message chiffré vous attend", "There's an encrypted message for you", "暗号を解いてみてください"],
 ["Trouvez la clé pour le lire.", "Find the key to decrypt it.", "正しい鍵を見つけると、メッセージが読めます。"],
 ["Mathis Glaner, mastère cybersécurité en alternance", "Mathis Glaner, work-study postgraduate in cybersecurity", "Mathis Glaner｜サイバーセキュリティ専攻"],
@@ -214,16 +220,58 @@ const TR=[
 ["Schéma : l'annuaire Active Directory passe par trois étapes, collecte avec ORADAD, analyse des écarts, puis correction", "Diagram: securing Active Directory in three steps: collecting data with ORADAD, analysing the findings, then remediating", "図：Active Directoryを強化する3つの手順（ORADADでのデータ収集、問題点の分析、改善対応）"],
 ["Schéma : quand le service principal tombe en panne, les utilisateurs basculent vers l'infrastructure de secours", "Diagram: when the main service goes down, users switch to the backup infrastructure", "図：主要サービスの停止時に、社員が予備のインフラへ切り替える流れ"],
 ["Schéma : un fil d'actualité avec une nouvelle vulnérabilité, un correctif publié et une technique d'attaque", "Diagram: a news feed showing a new vulnerability, a released patch and an attack technique", "図：新たな脆弱性、修正プログラムの公開、攻撃手法が並ぶニュース一覧"],
-["Mathis Glaner, cybersécurité", "Mathis Glaner, cybersecurity", "Mathis Glaner｜サイバーセキュリティ"]
+["Mathis Glaner, cybersécurité", "Mathis Glaner, cybersecurity", "Mathis Glaner｜サイバーセキュリティ"],
+["Depuis octobre 2025", "Since October 2025", "2025年10月〜現在"],
+["Alternant en cybersécurité", "Cybersecurity apprentice", "サイバーセキュリティ担当（就学・就業並行制度）"],
+["Hôpital public de santé mentale", "Public mental health hospital", "公立精神科病院"],
+["Audits mensuels de l'Active Directory", "Carry out monthly Active Directory audits", "Active Directoryの月次監査"],
+["Exploitation de l'EDR et traitement des incidents", "Operate the EDR solution and handle incidents", "EDRの運用とインシデント対応"],
+["Audit de sécurité d'un campus", "Audited one of the campuses", "キャンパスの監査"],
+["Préparation des postes et déploiement d'appareils sécurisés pour les patients", "Prepare workstations and deploy secured devices for patients", "業務用端末の準備、患者向けセキュリティ強化端末の導入"],
+["Support aux utilisateurs, y compris sur site", "Provide user support, including on site", "利用者からの問い合わせ対応と現場でのサポート"],
+["Mai à juillet 2025", "May to July 2025", "2025年5月〜7月"],
+["Stage réseau et support", "Network and support internship", "ネットワーク・サポート インターンシップ"],
+["Swiss Krono, industrie du bois", "Swiss Krono, wood panel manufacturer", "Swiss Krono（木質パネル製造）"],
+["Analyse et cartographie de la couverture Wi-Fi", "Analysed and mapped Wi-Fi coverage", "無線LANの調査と電波状況のマッピング"],
+["Gestion des commutateurs réseau", "Managed network switches", "スイッチの管理"],
+["Installation des postes et support aux utilisateurs", "Installed workstations and supported users", "端末の設置と利用者サポート"],
+["Janvier à mars 2024", "January to March 2024", "2024年1月〜3月"],
+["Stage supervision et réseau", "Monitoring and network internship", "監視・ネットワーク インターンシップ"],
+["Agence régionale de santé (ARS) Centre-Val de Loire", "Regional Health Agency (ARS), Centre-Val de Loire", "サントル＝ヴァル・ド・ロワール地域圏保健庁（ARS）"],
+["Déploiement d'un serveur de supervision Zabbix avec découverte automatique", "Deployed a Zabbix monitoring server with auto-discovery", "Zabbixによる監視サーバーの構築と自動検出機能の導入"],
+["Configuration de commutateurs Aruba", "Configured Aruba switches", "Aruba製スイッチの設定"],
+["Mise en place d'un poste dédié au support informatique", "Set up a dedicated machine for the IT helpdesk", "ヘルプデスク用端末の構築"],
+["Juillet à août 2023", "July to August 2023", "2023年7月〜8月"],
+["Stage supervision", "Monitoring internship", "監視システム更改 インターンシップ"],
+["Étude de solutions pour remplacer l'outil de supervision existant", "Researched options to replace the existing monitoring solution", "既存の監視システムに代わる製品の調査"],
+["Déploiement d'un serveur Nagios et configuration de SNMP v2 et v3", "Deployed a Nagios server and configured SNMP v2 and v3", "Nagiosサーバーの構築とSNMP v2／v3の設定"],
+["Écriture de scripts de supervision en Bash", "Wrote Bash monitoring scripts", "監視用Bashスクリプトの作成"],
+["Protéger", "Protect", "防御"],
+["Auditer l'Active Directory, exploiter un EDR et traiter les incidents.", "Auditing Active Directory, operating an EDR solution and handling incidents.", "Active Directoryの監査、EDRの運用、インシデント対応"],
+["Superviser", "Monitor", "監視"],
+["Déployer un serveur de supervision et automatiser les contrôles.", "Deploying monitoring servers and automating checks.", "監視サーバーの構築と監視作業の自動化"],
+["Connecter", "Connect", "ネットワーク"],
+["Déployer et administrer un réseau, analyser la couverture Wi-Fi.", "Deploying and administering networks, analysing Wi-Fi coverage.", "ネットワークの構築・運用、無線LANの調査"],
+["Accompagner", "Support", "サポート"],
+["Préparer les postes, suivre les tickets et aider les utilisateurs.", "Preparing workstations, handling tickets and helping users.", "端末の準備、チケット管理、利用者への対応"],
+["Expérience", "Experience", "職歴"],
+["Commutateurs Aruba", "Aruba switches", "Aruba製スイッチ"],
+["Wi-Fi", "Wi-Fi", "無線LAN"],
+["Lycée Benjamin Franklin. Services informatiques aux organisations : infrastructure, systèmes et réseaux.", "Lycée Benjamin Franklin. A two-year French higher education diploma in IT, focused on infrastructure, systems and networks.", "ベンジャミン・フランクリン校。フランスの2年制高等教育課程（IT分野）で、インフラ、システム、ネットワークを学びました。"],
+["Université Paris-Saclay. Métiers des réseaux et télécommunications.", "Paris-Saclay University. Networks and telecommunications.", "パリ・サクレー大学。ネットワーク・通信専攻"],
+["CESI, en cours. Formation menant à un titre reconnu, inscrit au RNCP.", "CESI, in progress. Leads to a recognised qualification listed in France's national register (RNCP).", "CESI、在学中。企業で働きながら学び、フランスの国家職業資格登録簿（RNCP）に登録された資格の取得を目指しています。"],
+["Langues", "Languages", "語学"],
+["Français, langue maternelle", "French, native", "フランス語（母語）"],
+["Anglais, niveau B2", "English, B2 level", "英語（CEFR B2）"]
 ];
 const LANGS=['fr','en','ja'],dict=new Map(TR.map(t=>[t[0],t]));let L=0;
 const tr=s=>dict.get(s)?.[L]??s;
 const $=i=>document.getElementById(i),A='ABCDEFGHIJKLMNOPQRSTUVWXYZ',KEY=9;
 $('sk').innerHTML=[
-['Protéger','Durcir des systèmes, segmenter un réseau, gérer les identités et les accès.','Linux, Windows Server, Active Directory, ORADAD, Pare-feu'],
-['Détecter','Collecter les journaux, analyser le trafic réseau, qualifier une alerte.','SIEM, Wireshark'],
-['Tester','Repérer les machines et les services exposés d\'un réseau, dans un cadre autorisé.','Nmap'],
-['Encadrer','Analyser les risques et traduire une exigence en mesures concrètes.','ISO 27001, RGPD, Continuité d\'activité']
+["Protéger", "Auditer l'Active Directory, exploiter un EDR et traiter les incidents.", "Active Directory, ORADAD, EDR, Continuité d'activité"],
+["Superviser", "Déployer un serveur de supervision et automatiser les contrôles.", "Zabbix, Nagios, SNMP v2/v3, Bash"],
+["Connecter", "Déployer et administrer un réseau, analyser la couverture Wi-Fi.", "Commutateurs Aruba, Wi-Fi"],
+["Accompagner", "Préparer les postes, suivre les tickets et aider les utilisateurs.", "Windows, Linux (Rocky Linux), GLPI"]
 ].map(([t,d,o])=>`<div><dt>${t}</dt><dd>${d}</dd><dd><ul>${o.split(', ').map(x=>`<li>${x}</li>`).join('')}</ul></dd></div>`).join('');
 
 const shift=(s,k)=>s.replace(/[A-Z]/g,c=>A[(A.indexOf(c)+k+26)%26]),words=()=>L?['AVAILABLE ','IN OCTOBER']:['DISPONIBLE','EN OCTOBRE'];
@@ -238,11 +286,13 @@ $('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboar
 const texts=[],W0=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 while(W0.nextNode()){const n=W0.currentNode,p=n.parentElement,key=p.dataset.k??n.data.trim();if(!p.closest('script,style,#msg,#say,#copy')&&dict.has(key))texts.push([n,key])}
 const labels=[...document.querySelectorAll('[aria-label]')].map(e=>[e,e.getAttribute('aria-label')]).filter(x=>dict.has(x[1]));
+/* Un CV par langue, dans l'ordre : français, anglais, japonais */
+const CVS=[$('cv').href,'CV_Mathis_Glaner_EN.pdf','CV_Mathis_Glaner_JA.pdf'];
 const title0=document.title;
 const setLang=l=>{L=Math.max(0,LANGS.indexOf(l));document.documentElement.lang=LANGS[L];
   for(const [n,t] of texts)n.data=tr(t).trim();
   for(const [e,t] of labels)e.setAttribute('aria-label',tr(t));
-  document.title=tr(title0);$('copy').textContent=tr("Copier l'adresse");set(k);
+  document.title=tr(title0);$('cv').href=CVS[L];$('copy').textContent=tr("Copier l'adresse");set(k);
   for(const b of $('lang').children)b.setAttribute('aria-pressed',b.dataset.l===LANGS[L])};
 let first=new URLSearchParams(location.search).get('lang')||location.hash.slice(1);
 if(!LANGS.includes(first)){try{first=localStorage.getItem('langue')}catch{}}
